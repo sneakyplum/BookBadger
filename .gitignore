@@ -30,7 +30,10 @@ node_modules
 /coverage
 
 # next.js
-/.next/
+.next/
+.windsurf/
+.claude/
+.agents/
 /out/
 
 # production
